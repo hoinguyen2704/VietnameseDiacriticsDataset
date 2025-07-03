@@ -1,0 +1,7 @@
+{
+  "vocab_size": 116582,
+  "max_len": 50,
+  "chunk_size": 100000,
+  "tokenizer_type": "keras-core",
+  "source_file": "train_cleaned.csv"
+}
