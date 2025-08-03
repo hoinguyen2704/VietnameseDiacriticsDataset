@@ -1,0 +1,323 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+.pybuilder/
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# poetry
+poetry.lock
+
+# pdm
+.pdm.toml
+
+# PEP 582
+__pypackages__/
+
+# Celery stuff
+celerybeat-schedule
+celerybeat.pid
+
+# SageMath parsed files
+*.sage.py
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# ============================================================================
+# PROJECT SPECIFIC
+# ============================================================================
+
+# Model checkpoints và weights
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.pb
+*.onnx
+*.tflite
+*.tfl
+*.lite
+
+# Checkpoint directories
+checkpoints/
+checkpoint/
+checkpoint_*/
+best_checkpoint.pt
+current_checkpoint.pt
+latest_checkpoint.pt
+
+# Pretrained models
+pretrained/
+pretrained_models/
+models/
+saved_models/
+weights/
+
+# Training logs và outputs
+logs/
+log/
+*.log
+tensorboard_logs/
+wandb/
+mlruns/
+runs/
+
+# Dataset files (nếu quá lớn)
+*.csv
+*.json
+*.jsonl
+*.txt
+*.tsv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.npz
+*.npy
+*.pkl
+*.pickle
+
+# Dataset directories
+data/
+dataset/
+datasets/
+raw_data/
+processed_data/
+Train_Full/
+VietnameseDiacriticsDataset/
+vietnamese_sentences/
+
+# Tokenizer files
+tokenizer.pkl
+tokenizer.json
+vocab.txt
+vocabulary.pkl
+
+# Configuration files với sensitive data
+config.json
+config.yaml
+config.yml
+.env
+secrets.json
+
+# Temporary files
+tmp/
+temp/
+.tmp/
+*.tmp
+*.temp
+
+# Cache files
+.cache/
+cache/
+*.cache
+
+# Output files
+output/
+outputs/
+results/
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.pdf
+*.eps
+
+# Jupyter notebook outputs
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+*.lnk
+
+# Linux
+*~
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+
+# Compressed files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Large files (>100MB)
+*.bin
+*.dat
+*.model
+
+# ============================================================================
+# SPECIFIC TO THIS PROJECT
+# ============================================================================
+
+# Transformer specific
+transformer_model.py.bak
+lstm_model.py.bak
+
+
+# Demo files
+demo_charts.py
+demo_*.py
+
+# Analysis files
+*_analysis.md
+*_report.md
+*_summary.md
+
+# Test files
+test_*.py
+*_test.py
+tests/
+
+# Documentation build
+docs/_build/
+site/
+
+# ============================================================================
+# KEEP THESE FILES
+# ============================================================================
+
+# Keep important project files
+!README.md
+!requirements.txt
+!setup.py
+!pyproject.toml
+!Makefile
+!Dockerfile
+!.dockerignore
+
+# Keep small sample data files
+!sample_data/
+!example_data/
+!demo_data/
+
+# Keep configuration templates
+!config_template.json
+!config_template.yaml 
